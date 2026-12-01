@@ -57,3 +57,48 @@ Grid Studies should be reviewed when designing grid interaction models, state ma
 ## Foundational Influences
 
 The interaction design of Book II is informed by the monome ecosystem, including Grid Studies, MLR, MLRV, Polygome, and related work by Brian Crabtree and Ezra Buchla (tehn). These projects are referenced as examples of alternative approaches to performance, sequencing, and grid-based interaction rather than as direct implementation targets.
+
+# Habitat Maturation
+
+Tidepool should not progress.
+
+Tidepool should mature.
+
+The goal is not unlocks, levels, or advancement.
+
+The goal is discovery.
+
+---
+
+## Philosophy
+
+A habitat that has existed for a long time should occasionally reveal something new.
+
+The observer should never be entirely sure they have seen everything.
+
+---
+
+## Possible Outcomes
+
+Over long periods of uptime:
+
+- Rare color variants
+- Unusual morphologies
+- Unexpected encounters
+- Environmental changes
+- New organisms
+- Habitat-specific quirks
+
+Changes should be probabilistic, not scripted.
+
+---
+
+## Success Criteria
+
+The observer occasionally thinks:
+
+> "I don't remember seeing that before."
+
+without being able to predict exactly when or why it happened.
+
+The habitat should remain capable of surprise.
